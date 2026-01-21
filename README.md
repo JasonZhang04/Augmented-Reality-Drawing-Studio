@@ -24,6 +24,7 @@ We present an AR Art Studio for Meta Quest 3 that allows artists to draw directl
 - Use either the html file or the javascript file. Copy the file content to Babylon JS playground and start.
 
 ### Video Demo and Posters: 
+- Link to a demo website: https://chuntungzhuangleo.github.io/3d-art-playground/
 - Link to google slide that contains a video demo: https://docs.google.com/presentation/d/1DNCq5btt9RkRGnNS3cmnlCxQEoxtVK_EeGlOpMKUnkQ/edit?usp=sharing
 - PNG format of poster is included in folder
 
